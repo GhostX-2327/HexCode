@@ -1,6 +1,17 @@
+
+/* Colours*/
+:root{
+    --c-white: hsl(0, 0%, 100%);
+    --c-gray-dark: hsl(233, 14%, 25%);
+
+    --colour-main-bg: var(--c-white);
+    --colour-text-dark:var(--c-gray-dark);
+    --colour-text-light:var(--c-white);
+}
+
 *, *::before,* ::after{
     box-sizing: border-box;
-}
+} 
 
 *{
     margin: 0;
