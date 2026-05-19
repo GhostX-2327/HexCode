@@ -1,0 +1,15 @@
+<Configuration>
+<Add SourcePath="C:\Users\ABDUL WARIS AKOREDE\Downloads\Office_2016_16.0.4229.1002_en_ru_x86-x64_v2.8_by_Ratiborus\Office_2016_16.0.4229.1002_en_ru_x86-x64_v2.8_by_Ratiborus\files\" OfficeClientEdition="64">
+    <Product ID="ProplusRetail">
+      <Language ID="en-us" />
+    </Product>
+    <Product ID="ProjectProRetail">
+      <Language ID="en-us" />
+    </Product>
+    <Product ID="VisioProRetail">
+      <Language ID="en-us" />
+    </Product>
+</Add>
+<Display Level="Full" AcceptEULA="TRUE" />
+<Updates UpdatePath="http://officecdn.microsoft.com/pr/64256afe-f5d9-4f86-8936-8840a6a4f5be" />
+</Configuration>

@@ -1,28 +1,49 @@
-
 /* Colours*/
-:root{
-    --c-white: hsl(0, 0%, 100%);
-    --c-gray-dark: hsl(233, 14%, 25%);
-
-    --colour-main-bg: var(--c-white);
-    --colour-text-dark:var(--c-gray-dark);
-    --colour-text-light:var(--c-white);
+:root {
+  --c-white: hsl(0, 0%, 100%);
+  --c-gray-dark: hsl(233, 14%, 25%);
+  --c-green: --colour-main-bg: var(--c-white);
+  --colour-text-dark: var(--c-gray-dark);
+  --colour-text-light: var(--c-white);
 }
 
-*, *::before,* ::after{
-    box-sizing: border-box;
-} 
-
-*{
-    margin: 0;
-
+*,
+*::before,
+* ::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
 }
 
 a {
-    text-decoration: none;
+  text-decoration: none;
 }
 
-img, picture,svg{
-    max-width: 100%;
-    display: block;   
+img,
+picture,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
+
+/*welcome Page*/
+.Navbar {
+  background-color: black;
+  overflow: hidden;
+}
+
+.Navbar a {
+  float: right;
+  border-radius: 10px;
+  padding: 14px 20px;
+  margin: 10px;
+  display: block;
+  color: white;
+  background-color: rgb(45, 155, 31);
+}
+
+.Navbar a:hover {
+  color: black;
 }
